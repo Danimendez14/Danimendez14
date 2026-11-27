@@ -14,10 +14,10 @@ My goal is to build intelligent, reliable systems that simplify real-world proce
 
 ### Areas of focus
 
-- **AI agents** — LLM-powered workflows and intelligent assistants.
-- **Business process automation** — workflow orchestration and process optimization.
-- **API integrations** — connecting applications, services, and data.
-- **Cloud computing** — building foundations for scalable solutions.
+- **AI agents** - LLM-powered workflows and intelligent assistants.
+- **Business process automation** - workflow orchestration and process optimization.
+- **API integrations** - connecting applications, services, and data.
+- **Cloud computing** - building foundations for scalable solutions.
 
 ### Portfolio
 
